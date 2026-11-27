@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Inayah</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGASI -->
+    <nav class="navbar">
+        <div class="logo">INAYAH.</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#organization">Organization</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">☰</div>
+    </nav>
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+        <div class="hero-bg" style="background-image: url('assets/home.webp');"></div>
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="highlight-wrapper">
+                    <span class="text">Every step</span>
+                    <span class="highlight-bg"></span>
+                </span>
+                <br>
+                <span class="highlight-wrapper">
+                    <span class="text">has its own story</span>
+                    <span class="highlight-bg"></span>
+                </span>
+                <br>
+                <span class="highlight-wrapper">
+                    <span class="text">Hi, I'm Inayah Maula</span>
+                    <span class="highlight-bg"></span>
+                </span>
+            </h1>
+            <p class="hero-desc">Lulusan fisika dengan minat pada pengolahan data, administrasi, dan analisis informasi.</p>
+            <div class="hero-btns">
+                <a href="#experience" class="btn-primary">View My Experience</a>
+                <a href="#projects" class="btn-outline">View My Projects</a>
+            </div>
+        </div>
+
+        <div class="wave-container">
+            <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
+                <path fill="#D7CAB7" fill-opacity="1" d="M0,160L48,170.7C96,181,192,203,288,208C384,213,480,203,576,181.3C672,160,768,128,864,138.7C960,149,1056,203,1152,213.3C1248,224,1344,192,1392,176L1440,160L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about section-padding">
+        <div class="container about-grid">
+            <div class="about-text">
+                <h2 class="section-title">Portfolio<br><span>Inayah Maula</span></h2>
+                <p class="about-subtitle">Lulusan S1 Fisika dengan ketertarikan di bidang Data Processing maupun Administrasi. Memiliki pengalaman sebagai Pengelola Data dan Quality Qontrol. 
+                    Selama kuliah, saya terbiasa menganalisis data eksperimen, membuat model Machine Learning, serta mengelola dokumentasi proyek dengan rapi.</p>
+                <div class="connect-socials">
+                    <a href="#contact" class="social-btn" data-scroll="#contact">Let's Connect &#8595;</a>
+                </div>
+            </div>
+            
+            <div class="about-image-wrapper">
+                <div class="popup-text popup-1">Data</div>
+                <div class="popup-text popup-2">Python</div>
+                <div class="popup-text popup-3">Machine Learning</div>
+                <div class="popup-text popup-4">Instrumentasi</div>
+                <div class="popup-text popup-5">SQL</div>
+                <div class="about-image">
+                    <img src="assets/profile.webp" alt="Profile Photo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE (Horizontal Scroll) -->
+    <section id="experience" class="experience-section exp-horizontal">
+        <div class="exp-track" id="expTrack">
+
+            <div class="exp-intro">
+                <h2 class="section-title" style="color: var(--pastel-earth);">Experience</h2>
+                <p>Scroll ke bawah untuk menjelajahi perjalanan saya.</p>
+            </div>
+
+            <div class="exp-item size-m offset-up">
+                <span class="exp-caption">PT Sekar Bumi Tbk, Oktober 2026 - November 2026</span>
+                <div class="exp-img"><img src="assets/qc.webp" alt="Exp 1"></div>
+                <div class="exp-text">
+                    <h4>Quality Control</h4>
+                    <p>Melakukan pemeriksaan kualitas udang selama proses pemasakan.</p>
+                    <ul class="exp-points">
+                        <li>Memeriksa 3-6 ton udang harian berdasarkan standar ukuran, kematangan, dan suhu.</li>
+                        <li>Mengidentifikasi 3-25% defect produk untuk mendukung penyortiran agar sesuai standar.</li>
+                        <li>Mencatat hasil pemeriksaan kualitas udang untuk evaluasi mutu produksi.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="exp-item size-s offset-down">
+                <span class="exp-caption">PPSDM Migas, Mei 2025</span>
+                <div class="exp-img"><img src="assets/ppsdm.webp" alt="Exp 2"></div>
+                <div class="exp-text">
+                    <h4>Pengelola Data (Magang)</h4>
+                    <p>Menganalisis data operasional boiler.</p>
+                    <ul class="exp-points">
+                        <li>Mengumpulkan dan mengolah data operasional boiler.</li>
+                        <li>Menganalisis efisiensi boiler dengan metode langsung (81,58%) dan tidak langsung (75,68%).</li>
+                        <li>Menyusun laporan serta menginterpretasikan perbedaan efisiensi berdasarkan faktor termal.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="exp-quote">
+                <p>Different <strong>experiences</strong>, different <strong>perspectives</strong>.</p>
+            </div>
+
+            <div class="exp-item size-l offset-up">
+                <span class="exp-caption">Online Shop, 2024</span>
+                <div class="exp-img"><img src="assets/bia.webp" alt="Exp 3"></div>
+                <div class="exp-text">
+                    <h4>Usaha Kolaborasi</h4>
+                    <p>Mengelola usaha Bia Merchandise bersama tim.</p>
+                    <ul class="exp-points">
+                        <li>Menganalisis kebutuhan pelanggan sebagai dasar pengembangan produk dan strategi penjualan.</li>
+                        <li>Mengembangkan ide produk dan berkoordinasi dengan tim dalam evaluasi operasional usaha.</li>
+                        <li>Mengedit 60+ konten produk dan mengelola Instagram untuk mendukung promosi penjualan.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="exp-item size-m offset-down">
+                <span class="exp-caption">KPPS, Januari 2024 - Februari 2024</span>
+                <div class="exp-img"><img src="assets/kpps.webp" alt="Exp 4"></div>
+                <div class="exp-text">
+                    <h4>Petugas KPPS</h4>
+                    <p>Mendukung pelaksanaan pemungutan suara.</p>
+                    <ul class="exp-points">
+                        <li>Melakukan koordinasi, kerja sama, dan mengarahkan pemilih sesuai prosedur.</li>
+                        <li>Membagikan surat suara.</li>
+                        <li>Mencatat, merekap, dan memeriksa kelengkapan administrasi hasil pemungutan suara.</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="exp-progress"><span id="expProgress"></span></div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="education-section section-padding">
+        <div class="container">
+            <div class="org-grid">
+                <div class="org-image">
+                    <img src="assets/education.webp" alt="Education Image">
+                </div>
+                <div class="org-content">
+                    <h2 class="section-title" style="color: var(--dark-burgundy);">Education</h2>
+                    <div class="org-card edu-card">
+                        <h4>Universitas Airlangga</h4>
+                        <p class="org-role">S1 Fisika | Agustus 2022 - Juli 2026</p>
+                        <p>Mata Kuliah Relevan:</p>
+                        <p></p>Manajemen Industri, Sistem Cerdas, Fisika Komputasi, Pengolahan Citra Digital, Kewirausahaan, Elektronika, Sensor dan Pengukuran, Mikroprosesor Dan Mikrokontroler, Perangkat Antar Muka, serta Instrumentasi Industri.</p>
+                        <div class="edu-pills">
+                            <span class="btn-static">Fisika Instrumentasi dan Komputasi</span>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ORGANIZATION -->
+    <section id="organization" class="section-padding bg-green-kelp">
+        <div class="container">
+            <div class="org-grid">
+                <div class="org-content">
+                    <h2 class="section-title" style="color: var(--pastel-earth);">Organization</h2>
+                    <div class="org-card" style="background: var(--olive-green); color: var(--pastel-earth);">
+                        <h4>Staff Kementrian Pengabdian Masyarakat</h4>
+                        <p class="org-role">Himpunan Mahasiswa Fisika | 2023 - 2024</p>
+                        <ul class="exp-points">
+                            <li>Menjadi Person in Charge (PIC) dalam program kerja Himafi Mengajar dengan tugas mengoordinasikan anggota tim sesuai tanggung jawab untuk 
+                            memastikan setiap kegiatan terlaksana sesuai rencana.</li>
+                            <li>Melakukan pengumpulan, pemeriksaan, dan pencatatan data kegiatan sebagai bahan dokumentasi dan pelaporan.</li>
+                            <li>Terlibat dalam kepanitiaan kegiatan seperti Kunjungan Industri, Ananta, dan Momentum pada bidang pendataan, hubungan masyarakat, dan perizinan. </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="org-image">
+                    <img src="assets/organization.webp" alt="Organization">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS (Foto Membulat dengan Bilah Info + Pop-up Detail) -->
+    <section id="projects" class="section-padding projects-section">
+        <div class="container">
+            <h2 class="section-title" style="color: var(--dark-burgundy);">Projects</h2>
+            <p class="pc-sub">Klik foto untuk melihat detail, atau klik cuplikan di kanan untuk proyek berikutnya.</p>
+
+            <div class="pc" id="projectCarousel">
+                <div class="pc-frame">
+                    <div class="pc-stage" id="pcStage" tabindex="0" role="region" aria-label="Carousel proyek"></div>
+
+                    <span class="pc-count" id="pcCount"></span>
+
+                    <div class="pc-info" id="pcInfo">
+                        <div class="pc-titlebox">
+                            <span class="pc-meta" id="pcMeta"></span>
+                            <h3 class="pc-title" id="pcTitle"></h3>
+                        </div>
+
+                        <div class="pc-controls">
+                            <button type="button" class="pc-arrow pc-prev" aria-label="Proyek sebelumnya">&#8592;</button>
+                            <button type="button" class="pc-btn" id="pcDetailBtn">Lihat Detail Project</button>
+                            <button type="button" class="pc-arrow pc-next" aria-label="Proyek berikutnya">&#8594;</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pc-progress"><span id="pcProgress"></span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pop-up detail proyek -->
+    <div class="pm" id="projectModal" aria-hidden="true">
+        <div class="pm-backdrop" id="pmBackdrop"></div>
+
+        <div class="pm-dialog" id="pmDialog" role="dialog" aria-modal="true" aria-labelledby="pmTitle" data-lenis-prevent>
+            <div class="pm-gallery">
+                <img class="pm-main" id="pmMain" alt="">
+                <div class="pm-thumbs" id="pmThumbs"></div>
+            </div>
+
+            <div class="pm-body">
+                <span class="pm-type" id="pmType"></span>
+                <h3 id="pmTitle"></h3>
+                <div class="pm-desc" id="pmDesc"></div>
+                <div class="pm-links">
+                    <a id="pmGithub" class="pm-link pm-link-fill" href="#" target="_blank" rel="noopener"><span>GitHub</span><span>&#8599;</span></a>
+                    <a id="pmDrive" class="pm-link" href="#" target="_blank" rel="noopener"><span>Google Drive</span><span>&#8599;</span></a>
+                    <a id="pmWebsite" class="pm-link" href="#" target="_blank" rel="noopener"><span>Website</span><span>&#8599;</span></a>
+                </div>
+            </div>
+        </div>
+
+        <button type="button" class="pm-close" id="pmClose" aria-label="Tutup">&times;</button>
+    </div>
+
+        <!-- SKILLS (Marquee) -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title text-center">Skills</h2>
+            <p class="skills-sub text-center"><span class="hint-desktop">Arahkan kursor ke baris untuk menghentikan gerakannya.</span><span class="hint-touch">Tekan dan tahan baris untuk menghentikan gerakannya.</span></p>
+        </div>
+
+        <div class="marquee-group">
+            <div class="marquee-label">Programming & Data</div>
+            <div class="marquee-row" style="--speed: 40s;">
+                <div class="marquee-track">
+                    <span class="marquee-pill hl-pink">Python</span>
+                    <span class="marquee-pill">Machine Learning</span>
+                    <span class="marquee-pill hl-olive">SQL</span>
+                    <span class="marquee-pill">Pandas</span>
+                    <span class="marquee-pill">NumPy</span>
+                    <span class="marquee-pill">Scikit-learn</span>
+                    <span class="marquee-pill">Data Analysis</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="marquee-group">
+            <div class="marquee-label">Tools & Office</div>
+            <div class="marquee-row reverse" style="--speed: 45s;">
+                <div class="marquee-track">
+                    <span class="marquee-pill">Microsoft Excel</span>
+                    <span class="marquee-pill">Google Workspace</span>
+                    <span class="marquee-pill hl-olive">BigQuery</span>
+                    <span class="marquee-pill">Git & GitHub</span>
+                    <span class="marquee-pill">Streamlit</span>
+                    <span class="marquee-pill hl-pink">Canva</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="marquee-group">
+            <div class="marquee-label">Soft Skills</div>
+            <div class="marquee-row" style="--speed: 50s;">
+                <div class="marquee-track">
+                    <span class="marquee-pill">Analytical Thinking</span>
+                    <span class="marquee-pill hl-pink">Problem Solving</span>
+                    <span class="marquee-pill">Time Management</span>
+                    <span class="marquee-pill">Teamwork</span>
+                    <span class="marquee-pill hl-olive">Communication</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATES (Daftar Editorial) -->
+    <section id="certificates" class="section-padding bg-pastel">
+        <div class="container">
+            <h2 class="section-title" style="color: var(--dark-burgundy);">Certificates</h2>
+            <p style="color: var(--green-kelp); margin-bottom: 40px;">Klik untuk melihat file sertifikat.</p>
+
+            <div class="cert-list">
+                <a href="https://drive.google.com/drive/folders/1wPpW3ikgN9FQAaBOE3eCAdis1_yMY37t?usp=sharing" target="_blank" class="cert-row">
+                    <span class="cert-year">2026</span>
+                    <div class="cert-main">
+                        <h3>Mini Course Data Analytics</h3>
+                        <p>RevoU</p>
+                    </div>
+                    <div class="cert-thumb"><span class="t1"></span><span class="t2"></span><span class="t3"></span><span class="t4"></span></div>
+                    <span class="cert-arrow">&#8599;</span>
+                </a>
+
+                <a href="https://drive.google.com/drive/folders/1U7JFPOjZVYu_hM1X3qfsWsWLprnKZznY?usp=sharing" target="_blank" class="cert-row">
+                    <span class="cert-year">2026</span>
+                    <div class="cert-main">
+                        <h3>English Language Proficiency Certificate (ELPT)</h3>
+                        <p>Pusat Bahasa dan Multibudaya, Universitas Airlangga</p>
+                    </div>
+                    <div class="cert-thumb"><span class="t1"></span><span class="t2"></span><span class="t3"></span><span class="t4"></span></div>
+                    <span class="cert-arrow">&#8599;</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT (Foto Potret Lengkung + Kolase Parallax) -->
+    <section id="contact" class="contact-section">
+        <div class="contact-grid" id="contactCollage">
+
+                        <!-- Foto -->
+            <div class="contact-visual">
+                <figure class="c-photo c-main" data-speed="-25">
+                    <div class="c-inner" data-depth="0.04">
+                        <img src="assets/kontak.webp" loading="lazy" decoding="async" alt="Foto profil">
+                    </div>
+                </figure>
+
+                <div class="c-photo c-badge" data-speed="30">
+                    <div class="c-inner" data-depth="0.08">
+                        <div class="open-badge"><span>Open<br>to work</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Info kontak -->
+            <div class="contact-info">
+                <span class="contact-label">Get in touch</span>
+                <h2 class="section-title">Let's Create Something<br>Beautiful Together.</h2>
+
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=inayahmaaula@gmail.com" target="_blank" class="contact-email">inayahmaaula@gmail.com <span>&#8599;</span></a>
+
+                <div class="copy-row">
+                    <button type="button" class="copy-btn" data-copy="inayahmaaula@gmail.com">Salin email</button>
+                    <button type="button" class="copy-btn" data-copy="page">Salin link website</button>
+                </div>
+
+                <div class="contact-links">
+                    <a href="https://linkedin.com/in/inayah-maula-88a547347/" target="_blank" rel="noopener" class="contact-social">LinkedIn</a>
+                    <a href="https://github.com/inayah8" target="_blank" rel="noopener" class="contact-social">GitHub</a>
+                    <a href="https://wa.me/6281239933236?text=Halo%20Inayah%2C%20saya%20ingin%20berdiskusi." target="_blank" rel="noopener" class="contact-social">WhatsApp</a>
+                </div>
+
+                <a href="assets/CV-Inayah.pdf" download class="btn-download contact-cv" style="background: var(--soiled-pink); color: var(--pastel-earth);">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                    Download CV (PDF)
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer style="background: var(--green-kelp); color: var(--pastel-earth);">
+        <p>&copy; 2026 Inayah.</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.29/dist/lenis.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
