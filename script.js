@@ -249,6 +249,19 @@ const projects = [
         website: 'https://udara-unair.streamlit.app/',
         github: 'https://github.com/inayah8/Udara-Fix.git',
         photos: ['assets/web.webp', 'assets/web1.webp', 'assets/web2.webp']
+    },
+    {
+        // PROYEK 9
+        title: 'Integrasi Sistem Pra-Pemrosesan Citra untuk Analisis Suhu Surabaya',
+        type: 'Web Development',
+        desc: [
+            'Proyek mata kuliah Pengolahan Citra Digital.',
+            'Projek studi mengenai suhu lingkungan di Surabaya dengan menggabungkan data deret waktu dan gambar digital. Fenomena Urban Heat Island (UHI) di kota-kota besar seperti Surabaya menyebabkan suhu udara dan permukaan kota lebih tinggi dibandingkan dengan area sekelilingnya, yang berimplikasi pada kenyamanan, penggunaan energi, dan kesehatan masyarakat. Untuk menganalisis variasi suhu ini, penelitian ini menggunakan metode yang mengkombinasikan analisis numerik dan visual.',
+            'Website ini berbasis Streamlit untuk memproses citra termal menjadi peta suhu yang lebih bersih dan terkalibrasi. Fitur utamanya meliputi denoising (Median Filter) dan peningkatan kontras (CLAHE) untuk memperjelas detail gambar, pengaturan colormap untuk visualisasi suhu, serta kalibrasi dua titik guna mengoreksi akurasi pembacaan sensor berdasarkan referensi suhu ambient, KOP, dan aspal.'
+        ],
+        website: 'https://pra-pemrosesan-suhu-surabaya.streamlit.app/',
+        github: 'https://github.com/inayah8/Pra-Pemrosesan-Suhu.git',
+        photos: ['assets/suhu.webp', 'assets/suhu3.webp', 'assets/suhu1.webp', 'assets/suhu2.webp']
     }
 ];
 
